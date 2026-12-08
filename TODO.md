@@ -19,7 +19,6 @@ Host features:
 * Versioning button for files
 	* Support for versioning URL, that can be embedded via 'revisionhistory' parameter in collabora UI
 * Custom actions for selected files (eg. assign files to accounting)
-* Better integration if living inside an iframe
 * Loading of resized image when previewing image (NextCloud API)
 
 # Would be nice
