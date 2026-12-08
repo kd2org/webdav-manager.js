@@ -169,7 +169,7 @@ As an example, here is the Apache configuration that will allow your local clien
 
 ## License
 
-GNU Affero GPL v3.
+GNU Anticapitalist GPL v3. If you need another license, please contact me.
 
 ## Authors
 
