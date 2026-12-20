@@ -76,5 +76,6 @@
 	'Never': 'Jamais',
 	'Ask for a password?': 'Demander un mot de passe ?',
 	'If supplied, people will need to enter this password to access the shared files.': 'Si renseigné, les personnes devront entrer ce mot de passe pour accéder au partage.',
-	'Create share link': 'Créer le partage'
+	'Create share link': 'Créer le partage',
+	'Enter new file name:': 'Indiquez le nom du nouvau fichier :'
 };

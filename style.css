@@ -36,6 +36,11 @@ a:hover {
 	text-decoration: underline;
 }
 
+/* disable focus ring when link was just clicked, but not for keyboard navigation */
+a:focus:not(:focus-visible) {
+	outline: none;
+}
+
 main table {
 	margin: 0 auto;
 	border-collapse: collapse;
@@ -526,6 +531,14 @@ dialog form > div {
 	gap: .3em;
 }
 
+.toolbar .create {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	align-items: center;
+	gap: .5em;
+}
+
 .toolbar .selection {
 	display: flex;
 	flex-wrap: wrap;
@@ -634,6 +647,15 @@ iframe, iframe body, .md_preview {
 	display: flex;
 	align-items: center;
 	justify-content: center;
+}
+
+/* For WOPI iframe, the close button is in the WOPI editor itself */
+.preview form:has(#wopi_frame) {
+	height: 100%;
+}
+
+.preview:has(#wopi_frame) p.close {
+	display: none;
 }
 
 .preview form > div {
@@ -1247,6 +1269,7 @@ body main tbody .buttons div.open {
 	}
 }
 
+/*
 @media (prefers-color-scheme: dark) {
 	:root {
 		--bg-color: #000;
@@ -1259,4 +1282,4 @@ body main tbody .buttons div.open {
 		--active-color: orange;
 	}
 }
-
+*/
