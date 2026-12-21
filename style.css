@@ -943,11 +943,15 @@ dialog.edit .md_preview {
 
 .loading .bg, .dragging .bg, .dialog .bg {
 	backdrop-filter: blur(5px);
-	background: rgba(255, 255, 255, 0.8);
+	background: rgba(200, 200, 200, 0.7);
 	opacity: 1;
 	width: 100%;
 	height: 100%;
 	z-index: 1000;
+}
+
+.loading .bg {
+	z-index: 1001;
 }
 
 body.dialog {
